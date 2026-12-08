@@ -447,7 +447,7 @@ function thread(it){
   if (!COMMENTS_ON) return "";
   return `<section class="thread" aria-label="コメント">
     <div class="thread__head"><h3>${ICON_C}コメント <span class="cnt" id="cmtCnt"></span></h3></div>
-    <p class="thread__intro">このシートの人へのひと言、自己紹介、「◯日の回に行きます」など、自由に書き込めます。件名や名前の欄はありません。名乗るとき（イニシャルなど）や連絡先を伝えたいときは本文に。</p>
+    <p class="thread__intro">このシートの人へのひと言、自己紹介、「◯日の回に行きます」など、自由に書き込めます。件名や名前の欄はありません。名乗りたいときや連絡先を伝えたいときは本文に。</p>
     <ol class="cmts" id="cmts"></ol>
     ${it.sample ? `<div class="cform cform--off">これは表示例のシートです。実際のシートにはここからコメントできます。</div>` : `<form class="cform" id="cform" autocomplete="off">
       <label for="cbody">コメントを書く</label>
